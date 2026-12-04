@@ -2,11 +2,11 @@
 
 ## Supported versions
 
-The latest published release is `v1.1.0`, which targets Triangle Engine `^8.1`. This branch prepares `2.0.0` for Engine 9, but that version has not been released. Report vulnerabilities with the exact package version and Engine version; the release and support status of `2.0.0` will be stated when it is published.
+The latest published release is `v2.0.0`, which targets Triangle Engine 9 and Localzet Server 7. The earlier `v1.1.0` release targets Engine `^8.1`. Include the exact package and runtime versions in a vulnerability report.
 
 ## Report a vulnerability
 
-Please report suspected vulnerabilities privately through GitHub's **Report a vulnerability** feature for this repository. Include the affected version, the relevant endpoint or configuration, and a minimal reproduction. Do not include real project tokens, uploaded private images, or production data.
+Please report suspected vulnerabilities privately by emailing [security@localzet.com](mailto:security@localzet.com). Include the affected version, the relevant endpoint or configuration, and a minimal reproduction. Do not include real project tokens, uploaded private images, or production data.
 
 ## Deployment guidance
 
